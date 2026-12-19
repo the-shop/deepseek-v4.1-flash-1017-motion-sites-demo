@@ -68,4 +68,4 @@ Model output is not deterministic, so a new run will produce different sites.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The pages are model output published as-is; brand names in the briefs are fictional.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) ([the-shop/mitnc](https://github.com/the-shop/mitnc)). The pages are model output published as-is; brand names in the briefs are fictional.
